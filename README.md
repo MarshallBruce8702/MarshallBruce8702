@@ -19,7 +19,7 @@
 <!--tech stack icons-->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,py,qt,cmake,js,pnpm,ts,java,nodejs,dotnet,css,html,htmx,powershell,bash,vscode,visualstudio,windows,linux,arch,debian,mint,apple,ai,aiscript,ps,au,pr,svg,blender,devto,discord,gcp,gmail,instagram,twitter,git,github,githubactions,gitlab,&perline=12" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,py,qt,cmake,js,pnpm,ts,java,nodejs,dotnet,css,html,htmx,powershell,bash,vscode,visualstudio,windows,linux,arch,debian,mint,apple,ai,aiscript,ps,au,pr,svg,blender,devto,discord,gcp,gmail,instagram,twitter,git,github,githubactions,gitlab,&perline=18" />
   </a>
 </p>
 <br>
