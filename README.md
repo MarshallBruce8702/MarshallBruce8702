@@ -1,16 +1,32 @@
-## Hi there 👋
+![Github Banner](https://github.com/Jaydeep-Yadav/Jaydeep-Yadav/blob/main/banner.png)
+<h1 align="center">Hi 👋  [I'm Marshall Bruce] / [MarshallB] ✨ </h1> 
 
-<!--
-**MarshallBruce8702/MarshallBruce8702** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <a href="https://www.youtube.com/@marshallbruce8702" target="blank"><img align="center" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="@marshallbruce8702"  /></a>
+<a href="https://www.tiktok.com/@marshallbruce8702" target="blank"><img align="center" src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="@marshallbruce8702" /></a>
+<a href="https://fb.com/marshallbruce8702" target="blank"><img align="center" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="marshallbruce8702"  /></a>
+<a href="https://linkedin.com/in/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="marshallbruce8702"/></a>
+<a href = "mailto:marshallbruce8702v@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="@marshallbruce8702"  /></a>
+  </p>
+<br>
 
-Here are some ideas to get you started:
+<h2 > *Languages,Tools, IDEs and Softwares*👨🏻‍💻</h2>
+<!--tech stack icons-->
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,py,qt,cmake,js,pnpm,ts,java,nodejs,dotnet,css,html,htmx,powershell,bash,vscode,visualstudio,windows,linux,arch,debian,mint,apple,ai,aiscript,ps,au,pr,svg,blender,devto,discord,gcp,gmail,instagram,twitter,git,github,githubactions,gitlab,&perline=12" />
+  </a>
+</p>
+<br>
+<!-------------------------->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+### 🐍 Contribution Snake
+![snake gif](https://github.com/JonasBlx/JonasBlx/blob/output/github-contribution-grid-snake.svg)
+
+
+<br>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" /> <!-- line breaker -->
+
