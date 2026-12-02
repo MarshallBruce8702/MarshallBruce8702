@@ -13,7 +13,7 @@
 <a href = "mailto:marshallbruce8702v@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="@marshallbruce8702"  /></a>
 </p>
 
-<h2 > *Languages,Tools, IDEs and Softwares*👨🏻‍💻</h2>
+<h2 > *Languages,Tools, IDEs and Softwares* [Just 4 Fun] </h2>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" /> <!-- line breaker -->
 
 <!--tech stack icons-->
@@ -34,3 +34,5 @@
 
 <br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" /> <!-- line breaker -->
+
+<h3 align="left">Support:</h3> <p align="left"> </a> <a href="https://paypal.me/MarshallB8702"> <img src="https://img.shields.io/badge/-PayPal-003087?style=flat&logo=paypal&logoColor=white" height="50" width="150" alt="PayPal"/> </a> 
